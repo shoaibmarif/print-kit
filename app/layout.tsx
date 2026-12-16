@@ -14,6 +14,20 @@ const theme = site.theme ? ({ "--tk-brand": site.theme.accent } as CSSProperties
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en" className={`${body.variable} ${display.variable}`} style={theme}>
+      <head>
+        {/* Google Tag Manager (loads on every visit, no consent gate: owner decision). */}
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WCZFZ7F4"></script>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+`,
+          }}
+        />
+      </head>
       <body>
         <SiteLayout site={site}>{children}</SiteLayout>
       </body>
