@@ -6,7 +6,7 @@ export const site: SiteConfig = {
   name: "Printables",
   tagline: "Free Printables tools that run in your browser",
   description: "Printables for families, teachers, schools and tuition centres: Dual calendar printable, Weekly planner printable, Grocery list printable, School timetable printable, Exam result card template, Fee voucher template, Tuition attendance sheet, Graph and lined paper generator, Name tracing worksheets, Weekly meal plan printable, Doctor visit question list, Elderly care schedule, Multiplication table printer, Math worksheet generator, Chore chart maker. Free tools that run in your browser — your files never leave your device.",
-  url: "https://toolvanta-printkit.netlify.app",
+  url: "https://print-kit.netlify.app",
   theme: { accent: "#e9ea7b" },
   tools: [
     { slug: "", name: "Dual calendar printable", description: "Dual calendar printable — Islamic + Gregorian. Free, private and works in your browser; nothing is uploaded." },

@@ -1,4 +1,4 @@
-# Printables (toolvanta-printkit.netlify.app)
+# Printables (print-kit.netlify.app)
 
 Printables makes paper things that families, teachers and tuition centres print every week: an Islamic and Gregorian calendar, school timetables, fee vouchers, result cards, attendance sheets, math worksheets, tracing sheets and home planners. It is for a parent in Rawalpindi who wants a chore chart tonight, a tuition teacher in Hyderabad who needs a monthly attendance register, and a small school office in Multan that still prints fee vouchers in three parts. This README is the build prompt: an agent given only this file should be able to finish the site to the standard below.
 
@@ -7,7 +7,7 @@ Printables makes paper things that families, teachers and tuition centres print 
 | Item | Value |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://toolvanta-printkit.netlify.app |
+| Live URL | https://print-kit.netlify.app |
 | Category | B. PDF & Documents |
 | Sister projects | PDF Studio (pdfweave), Docs Kit (fileconvertlab, folder `fileconvertly`), Business Document Maker (dockit), Office Letter Generator (letterkit) |
 | Local dev port | 4201 (`npm run dev`, then http://localhost:4201) |
@@ -20,7 +20,7 @@ Printables makes paper things that families, teachers and tuition centres print 
 
 ## 2. Prompt for the AI agent
 
-You are building Printables, a static website of 15 printable generators at toolvanta-printkit.netlify.app. Each tool produces one or more print-ready pages: a dual Islamic and Gregorian calendar, a weekly planner, a grocery list, a school timetable, an exam result card, a three-part fee voucher, a tuition attendance sheet, graph and lined paper, name tracing worksheets, a weekly meal plan, a doctor visit question list, an elderly care schedule, multiplication tables, math worksheets and a chore chart.
+You are building Printables, a static website of 15 printable generators at print-kit.netlify.app. Each tool produces one or more print-ready pages: a dual Islamic and Gregorian calendar, a weekly planner, a grocery list, a school timetable, an exam result card, a three-part fee voucher, a tuition attendance sheet, graph and lined paper, name tracing worksheets, a weekly meal plan, a doctor visit question list, an elderly care schedule, multiplication tables, math worksheets and a chore chart.
 
 Your users are parents, primary teachers, home tutors, small school offices and family carers, mostly in Pakistan and other South Asian and Gulf households, and anyone who searches for a free printable. They print on ordinary home or office printers, usually A4, sometimes Letter. They want the page to look neat, use little ink, and come out at the right size: graph paper squares must be exactly 5 mm, and a fee voucher must cut cleanly into three parts.
 
@@ -64,7 +64,7 @@ No tool is finished yet. Each route is a placeholder that renders the shared `To
 - **Units.** Every page is an SVG with a `viewBox` in millimetres. A4 is 210 x 297 mm, Letter 215.9 x 279.4 mm, A5 148 x 210 mm, A3 297 x 420 mm. Orientation portrait or landscape.
 - **Margins.** 5 to 25 mm, default 10 mm, with a "Printer safe area" note: most home printers cannot print the outer 3 to 5 mm.
 - **Ink saver.** Every tool has Colour, Light (tints at 15%, thin lines) and Black and white modes. Light is the default for full-page grids.
-- **Header and footer.** Optional title, name line, date line and small footer text, all editable; a tiny "toolvanta-printkit.netlify.app" footer that can be switched off.
+- **Header and footer.** Optional title, name line, date line and small footer text, all editable; a tiny "print-kit.netlify.app" footer that can be switched off.
 - **Output.** Print through a print stylesheet that sets `@page` size and zero browser margins with a reminder to choose "Actual size" or "100%"; Download PDF with `pdf-lib` loaded on demand, drawing SVG paths and embedded Nunito subsets for Latin text; Download PNG at 150 or 300 dpi via an offscreen canvas; Urdu and Arabic pages use the browser's print to PDF because pdf-lib does not shape those scripts.
 - **Batch.** Tools that print per student or per day render pages in a Web Worker with a progress bar ("Page 14 of 40") and a Cancel button, and produce one multi-page PDF.
 - **Seeded randomness.** Worksheets use a seeded random generator (mulberry32) so a seed in the share link reproduces the same sheet.
@@ -834,4 +834,4 @@ Lengths count characters including spaces.
 - [ ] Lighthouse 95 or more in every category on home and three tool pages
 - [ ] Legal pages, contact details from `shared/core/owner.ts`, sponsor list on every tool page, consent banner and GA4 as in `docs/PROJECT_RULES.md`
 - [ ] Two blog posts published with facts verified
-- [ ] Deployed to https://toolvanta-printkit.netlify.app with Search Console and Bing verified
+- [ ] Deployed to https://print-kit.netlify.app with Search Console and Bing verified
